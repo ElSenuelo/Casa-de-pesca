@@ -90,12 +90,13 @@
       "visible": true
     },
     {
-      "nombre": "Gorro con protección solar",
-      "categoria": "Indumentaria",
-      "precio": 25,
-      "moneda": "US$",
-      "stock": 6,
-      "descripcion": "Ejemplo de precio en dólares.",
+      "nombre": "Reel Maruri Luna",
+      "categoria": "Reels",
+      "precio": 1600,
+      "moneda": "$U",
+      "stock": 3,
+      "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
+      "imagen": "img/productos/luna.jpeg",
       "visible": true
     }
   ]
