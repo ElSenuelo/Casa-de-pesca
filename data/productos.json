@@ -80,11 +80,13 @@
       "visible": true
     },
     {
-      "nombre": "Caja de pesca doble fondo",
-      "categoria": "Líneas y accesorios",
+      "nombre": "Reel Maruri Kawana K-6000",
+      "categoria": "Reels",
+      "precio": 1500,
       "moneda": "$U",
       "stock": 5,
-      "descripcion": "Ejemplo de producto sin precio cargado: muestra 'Consultar precio'.",
+      "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
+      "imagen": "img/productos/kawana.jpeg",
       "visible": true
     },
     {
