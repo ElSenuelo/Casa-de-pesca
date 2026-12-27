@@ -21,21 +21,23 @@
       "visible": true
     },
     {
-      "nombre": "Caña telescópica 2,10 m",
-      "categoria": "Cañas",
-      "precio": 1890,
+      "nombre": "Reel Arena By Marine Sport",
+      "categoria": "Reels",
+      "precio": 850,
       "moneda": "$U",
-      "stock": 12,
-      "descripcion": "Caña liviana para pesca de costa y río. Ejemplo para probar el catálogo.",
+      "stock": 2,
+      "descripcion": "Reel Frontal\nMarca Arena de Marine Sport\nTamaño 4000\nDisponible en Rojo y Gris",
+      "imagen": "img/productos/arena.jpeg",
       "visible": true
     },
     {
-      "nombre": "Reel frontal 4000",
+      "nombre": "Reel Grafeno de Pinnacle",
       "categoria": "Reels",
-      "precio": 3250,
+      "precio": 950,
       "moneda": "$U",
-      "stock": 3,
-      "descripcion": "Reel con 5 rulemanes y freno frontal. Ejemplo para probar el catálogo.",
+      "stock": 1,
+      "descripcion": "Reel frontal\nMarca Pinnacle\nTamaño 4000",
+      "imagen": "img/productos/grafeno.jpeg",
       "visible": true
     },
     {
