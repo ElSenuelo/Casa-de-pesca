@@ -1,6 +1,15 @@
 {
   "productos": [
     {
+      "nombre": "Reel Maruri Toro",
+      "categoria": "Reels",
+      "precio": 1100,
+      "moneda": "$U",
+      "stock": 1,
+      "descripcion": "Reel frontal\nMarca Maruri\nTamaño 6000",
+      "visible": true
+    },
+    {
       "nombre": "Reel Maruri Dakar",
       "categoria": "Reels",
       "precio": 1000,
@@ -8,15 +17,6 @@
       "stock": 1,
       "descripcion": "Reel frontal\nMarca Maruri\nTamaño 5000",
       "imagen": "img/productos/WhatsApp Image 2026-12-26 at 19.53.57.jpeg",
-      "visible": true
-    },
-    {
-      "nombre": "Combo señuelos x6",
-      "categoria": "Combos",
-      "precio": 2190,
-      "moneda": "$U",
-      "stock": 7,
-      "descripcion": "Incluye: 6 señuelos minnow 9 cm y un pack de anzuelos Nº 4. Ejemplo para probar el catálogo.",
       "visible": true
     },
     {
