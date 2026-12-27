@@ -61,18 +61,18 @@
       "visible": true
     },
     {
-      "nombre": "Anzuelos Nº 4 (pack x 20)",
-      "categoria": "Anzuelos",
-      "precio": 180,
+      "nombre": "Reel FireCast de Zest",
+      "categoria": "Reels",
       "moneda": "$U",
-      "stock": 40,
-      "descripcion": "Anzuelos de acero al carbono. Ejemplo para probar el catálogo.",
+      "stock": 3,
+      "descripcion": "Reel Frontal\nMarca Zest\nTamaño 4000",
+      "imagen": "img/productos/zest.jpeg",
       "visible": true
     },
     {
       "nombre": "Línea monofilamento 0,30 mm",
       "categoria": "Líneas y accesorios",
-      "precio": 650,
+      "precio": 950,
       "moneda": "$U",
       "stock": 8,
       "descripcion": "Bobina de 300 m. Ejemplo para probar el catálogo.",
