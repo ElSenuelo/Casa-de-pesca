@@ -129,6 +129,16 @@
       "descripcion": "Reel Rotativo\nMarca Marine Sport\nManija Derecha",
       "imagen": "img/productos/ventura.jpeg",
       "visible": true
+    },
+    {
+      "nombre": "Reel Voxxi CC3",
+      "categoria": "Reels",
+      "precio": 1350,
+      "moneda": "$U",
+      "stock": 3,
+      "descripcion": "Reel Rotativo\nMarca Voxxi\nManija Derecha\nManija Izquierda",
+      "imagen": "img/productos/WhatsApp Image 2026-12-27 at 16.24.23.jpeg",
+      "visible": true
     }
   ]
 }
