@@ -70,12 +70,13 @@
       "visible": true
     },
     {
-      "nombre": "Línea monofilamento 0,30 mm",
-      "categoria": "Líneas y accesorios",
+      "nombre": "Reel Maruri Fate",
+      "categoria": "Reels",
       "precio": 950,
       "moneda": "$U",
-      "stock": 8,
-      "descripcion": "Bobina de 300 m. Ejemplo para probar el catálogo.",
+      "stock": 4,
+      "descripcion": "Reel Frontal\nMarca Maruri\nTamaño 5000",
+      "imagen": "img/productos/WhatsApp Image 2026-12-27 at 11.53.13.jpeg",
       "visible": true
     },
     {
