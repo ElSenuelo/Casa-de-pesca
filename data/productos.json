@@ -5,7 +5,7 @@
       "categoria": "Reels",
       "precio": 1100,
       "moneda": "$U",
-      "stock": 1,
+      "stock": 4,
       "descripcion": "Reel frontal\nMarca Maruri\nTamaño 6000",
       "imagen": "img/productos/toro.jpeg",
       "visible": true
@@ -15,7 +15,7 @@
       "categoria": "Reels",
       "precio": 1000,
       "moneda": "$U",
-      "stock": 1,
+      "stock": 4,
       "descripcion": "Reel frontal\nMarca Maruri\nTamaño 5000",
       "imagen": "img/productos/WhatsApp Image 2026-12-26 at 19.53.57.jpeg",
       "visible": true
@@ -25,7 +25,7 @@
       "categoria": "Reels",
       "precio": 850,
       "moneda": "$U",
-      "stock": 2,
+      "stock": 5,
       "descripcion": "Reel Frontal\nMarca Arena de Marine Sport\nTamaño 4000\nDisponible en Rojo y Gris",
       "imagen": "img/productos/arena.jpeg",
       "visible": true
@@ -35,7 +35,7 @@
       "categoria": "Reels",
       "precio": 950,
       "moneda": "$U",
-      "stock": 1,
+      "stock": 4,
       "descripcion": "Reel frontal\nMarca Pinnacle\nTamaño 4000",
       "imagen": "img/productos/grafeno.jpeg",
       "visible": true
@@ -45,7 +45,7 @@
       "categoria": "Reels",
       "precio": 1000,
       "moneda": "$U",
-      "stock": 1,
+      "stock": 4,
       "descripcion": "Reel Frontal\nMarca Maruri\nTamaño 4000\nCarrete en Aluminio",
       "imagen": "img/productos/montana.jpeg",
       "visible": true
