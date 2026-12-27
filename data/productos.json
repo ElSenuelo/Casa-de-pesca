@@ -51,12 +51,13 @@
       "visible": true
     },
     {
-      "nombre": "Cuchara ondulante 18 g",
-      "categoria": "Señuelos",
-      "precio": 290,
+      "nombre": "Reel Elite 3000",
+      "categoria": "Reels",
+      "precio": 900,
       "moneda": "$U",
-      "stock": 0,
-      "descripcion": "Ejemplo de producto sin stock.",
+      "stock": 4,
+      "descripcion": "Reel Frontal\nMarca Elite\nTamaño 3000",
+      "imagen": "img/productos/elite.jpeg",
       "visible": true
     },
     {
