@@ -139,6 +139,16 @@
       "descripcion": "Reel Rotativo\nMarca Voxxi\nManija Derecha\nManija Izquierda",
       "imagen": "img/productos/WhatsApp Image 2026-12-27 at 16.24.23.jpeg",
       "visible": true
+    },
+    {
+      "nombre": "Caña Avenger Amrine Sport para Rotativo",
+      "categoria": "Cañas",
+      "precio": 2000,
+      "moneda": "$U",
+      "stock": 2,
+      "descripcion": "Caña para Reel Rotativo\nMarca Marine Sport\n1.68m\nLinea 17-25lb\nPotencia Medio-Pesada\nAcción Rápida\n",
+      "imagen": "img/productos/WhatsApp Image 2026-12-27 at 16.39.20.jpeg",
+      "visible": true
     }
   ]
 }
