@@ -98,6 +98,16 @@
       "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
       "imagen": "img/productos/luna.jpeg",
       "visible": true
+    },
+    {
+      "nombre": "Reel Maruri Leopardo",
+      "categoria": "Reels",
+      "precio": 1600,
+      "moneda": "$U",
+      "stock": 2,
+      "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
+      "imagen": "img/productos/leopardo.jpeg",
+      "visible": true
     }
   ]
 }
