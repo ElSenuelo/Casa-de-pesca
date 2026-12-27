@@ -112,10 +112,21 @@
     {
       "nombre": "Reel Maruri Tigón",
       "categoria": "Reels",
+      "precio": 2600,
       "moneda": "$U",
       "stock": 2,
       "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
       "imagen": "img/productos/tigon.jpeg",
+      "visible": true
+    },
+    {
+      "nombre": "Reel Ventura VT10 MarineSport ",
+      "categoria": "Reels",
+      "precio": 3500,
+      "moneda": "$U",
+      "stock": 2,
+      "descripcion": "Reel Rotativo\nMarca Marine Sport\nManija Derecha",
+      "imagen": "img/productos/ventura.jpeg",
       "visible": true
     }
   ]
