@@ -108,6 +108,15 @@
       "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
       "imagen": "img/productos/leopardo.jpeg",
       "visible": true
+    },
+    {
+      "nombre": "Reel Maruri Tigón",
+      "categoria": "Reels",
+      "moneda": "$U",
+      "stock": 2,
+      "descripcion": "Reel Rotativo\nMarca Maruri\nManija Derecha",
+      "imagen": "img/productos/tigon.jpeg",
+      "visible": true
     }
   ]
 }
