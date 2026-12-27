@@ -41,12 +41,13 @@
       "visible": true
     },
     {
-      "nombre": "Señuelo minnow 9 cm",
-      "categoria": "Señuelos",
-      "precio": 420,
+      "nombre": "Reel Maruri Montana",
+      "categoria": "Reels",
+      "precio": 1000,
       "moneda": "$U",
-      "stock": 25,
-      "descripcion": "Señuelo flotante con dos anzuelos triples. Ejemplo para probar el catálogo.",
+      "stock": 1,
+      "descripcion": "Reel Frontal\nMarca Maruri\nTamaño 4000\nCarrete en Aluminio",
+      "imagen": "img/productos/montana.jpeg",
       "visible": true
     },
     {
