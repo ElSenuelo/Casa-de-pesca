@@ -169,6 +169,15 @@
       "descripcion": "Caña para Reel Rotativo\nMarca Marine Sport\n1.83m\nLinea 18-40lb\nPotencia Pesada\nAcción Rapida\n1 Tramos",
       "imagen": "img/productos/WhatsApp Image 2026-12-27 at 16.44.44-1.jpeg",
       "visible": true
+    },
+    {
+      "nombre": "Caña lagunaII by Marine Sport para rotativo",
+      "categoria": "Cañas",
+      "precio": 1400,
+      "moneda": "$U",
+      "stock": 2,
+      "descripcion": "Caña para Reel Rotativo\nMarca Marine Sport\n1.83m\nLinea 15-30lb\nPotencia Medio-Pesada\nAcción Rápida\n2 tramos",
+      "visible": true
     }
   ]
 }
