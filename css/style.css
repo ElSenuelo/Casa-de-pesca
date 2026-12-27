@@ -198,29 +198,22 @@ h1, h2, p { margin: 0; }
 }
 .hero__texto > p { margin-top: 6px; font-size: .95rem; color: #e6edf4; }
 
-/* ---------- Caña con reel: menú de categorías ---------- */
+/* ---------- Menú de categorías ---------- */
 
 .menu { position: relative; flex: none; }
 
 .menu__boton {
   display: block;
-  padding: 4px;
+  padding: 0;
   border: 0;
-  border-radius: 12px;
+  border-radius: 50%;
   background: none;
   color: #fff;
   cursor: pointer;
 }
-.menu__boton svg { display: block; width: 84px; height: auto; overflow: visible; }
-
-.cana {
-  transform-origin: 9px 67px;
-  transition: transform .6s cubic-bezier(.3, 1.6, .5, 1);
-}
-.menu--abierto .cana { transform: rotate(-12deg); }
-
-.pez { opacity: 0; transition: opacity .3s .25s; }
-.menu--abierto .pez { opacity: 1; }
+.menu__boton svg { display: block; width: 48px; height: 48px; }
+.menu__boton:hover,
+.menu--abierto .menu__boton { background: rgba(255, 255, 255, .15); }
 
 .menu__lista {
   position: absolute;
@@ -520,8 +513,7 @@ dialog::backdrop { background: rgba(10, 24, 40, .6); }
   .hero__fila { gap: 56px; }
   .hero h1 { font-size: 1.8rem; }
   .hero__texto > p { font-size: 1.05rem; }
-  .menu { margin-block: -14px; }
-  .menu__boton svg { width: 120px; }
+  .menu__boton svg { width: 56px; height: 56px; }
 
   .catalogo { padding: 20px 24px 56px; }
   .grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -552,11 +544,11 @@ dialog::backdrop { background: rgba(10, 24, 40, .6); }
   .marca__texto strong { font-size: 1rem; }
   .hero__logo { width: 72px; }
   .hero h1 { font-size: 1.1rem; }
-  .menu__boton svg { width: 68px; }
+  .menu__boton svg { width: 44px; height: 44px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .cana, .pez { transition: none; }
+  .btn { transition: none; }
   .menu__lista { animation: none; }
 }
